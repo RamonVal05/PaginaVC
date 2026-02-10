@@ -50,6 +50,20 @@ h1{
     }
     
 }
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    color: #FFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 15px;
+}
 .catalogo{
     display: flex;
     flex-wrap: wrap;
@@ -69,6 +83,7 @@ h1{
   overflow: hidden;
   border-radius: 10px;
   cursor: pointer;
+  position: relative;
 }
 
 .catalogo-servicio img {
@@ -77,6 +92,9 @@ h1{
     object-fit: cover;
    transition: filter 0.3s ease, transform 0.3s ease;
     
+}
+.catalogo-servicio:hover .overlay{
+    opacity: 1;
 }
 /*Estilo Boton de enlace a Whatsapp*/
 .whatsapp-button{
